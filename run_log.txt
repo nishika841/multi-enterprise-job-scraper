@@ -1,0 +1,173 @@
+Scrape log initialized.
+2026-04-01 09:36:34,293 [INFO] accenture_scraper: Starting Accenture scraper
+2026-04-01 09:36:35,608 [INFO] accenture_scraper: Endpoint rejected https://accenture.wd3.myworkdayjobs.com/wday/cxs/accenturecareers/Careers/jobs with status 422
+2026-04-01 09:36:36,069 [INFO] accenture_scraper: Endpoint rejected https://accenture.wd3.myworkdayjobs.com/wday/cxs/accenturecareers/AccentureCareers/jobs with status 422
+2026-04-01 09:36:37,470 [INFO] accenture_scraper: Endpoint rejected https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenturecareers/Careers/jobs with status 422
+2026-04-01 09:39:05,441 [INFO] wellsfargo_scraper: Starting Wells Fargo scraper
+2026-04-01 09:39:06,619 [INFO] wellsfargo_scraper: Endpoint rejected https://wellsfargo.wd1.myworkdayjobs.com/wday/cxs/wellsfargo/External_Career_Site/jobs with status 422
+2026-04-01 09:39:06,945 [INFO] wellsfargo_scraper: Endpoint rejected https://wellsfargo.wd1.myworkdayjobs.com/wday/cxs/wellsfargo/WF-External/jobs with status 422
+2026-04-01 09:39:08,134 [INFO] wellsfargo_scraper: Endpoint rejected https://wellsfargo.wd5.myworkdayjobs.com/wday/cxs/wellsfargo/External/jobs with status 422
+2026-04-01 09:40:36,996 [INFO] apple_scraper: Starting Apple scraper
+2026-04-01 09:40:43,313 [INFO] apple_scraper: Scroll round 1 collected 21 candidate urls
+2026-04-01 09:40:43,313 [INFO] apple_scraper: Collected 21 detail urls
+2026-04-01 09:40:46,654 [INFO] apple_scraper: Processed detail 1/21; jobs=1
+2026-04-01 09:40:50,149 [INFO] apple_scraper: Processed detail 2/21; jobs=2
+2026-04-01 09:40:53,483 [INFO] apple_scraper: Processed detail 3/21; jobs=3
+2026-04-01 09:40:57,286 [INFO] apple_scraper: Processed detail 4/21; jobs=4
+2026-04-01 09:41:00,815 [INFO] apple_scraper: Processed detail 5/21; jobs=5
+2026-04-01 09:41:03,828 [INFO] apple_scraper: Processed detail 6/21; jobs=6
+2026-04-01 09:41:07,534 [INFO] apple_scraper: Processed detail 7/21; jobs=7
+2026-04-01 09:41:11,364 [INFO] apple_scraper: Processed detail 8/21; jobs=8
+2026-04-01 09:41:15,100 [INFO] apple_scraper: Processed detail 9/21; jobs=9
+2026-04-01 09:41:18,521 [INFO] apple_scraper: Processed detail 10/21; jobs=10
+2026-04-01 09:41:21,938 [INFO] apple_scraper: Processed detail 11/21; jobs=11
+2026-04-01 09:41:25,493 [INFO] apple_scraper: Processed detail 12/21; jobs=12
+2026-04-01 09:41:29,414 [INFO] apple_scraper: Processed detail 13/21; jobs=13
+2026-04-01 09:41:32,280 [INFO] apple_scraper: Processed detail 14/21; jobs=14
+2026-04-01 09:41:35,294 [INFO] apple_scraper: Processed detail 15/21; jobs=15
+2026-04-01 09:41:39,412 [INFO] apple_scraper: Processed detail 16/21; jobs=16
+2026-04-01 09:41:42,694 [INFO] apple_scraper: Processed detail 17/21; jobs=17
+2026-04-01 09:41:46,075 [INFO] apple_scraper: Processed detail 18/21; jobs=18
+2026-04-01 09:41:49,377 [INFO] apple_scraper: Processed detail 19/21; jobs=19
+2026-04-01 09:41:53,920 [INFO] apple_scraper: Processed detail 20/21; jobs=20
+2026-04-01 09:41:56,402 [INFO] apple_scraper: Finished Apple scraper with 20 jobs
+2026-04-01 09:41:57,317 [INFO] goldman_scraper: Starting Goldman Sachs scraper
+2026-04-01 09:42:05,276 [INFO] goldman_scraper: Scroll round 1 collected 2 candidate urls
+2026-04-01 09:42:07,819 [INFO] goldman_scraper: Scroll round 2 collected 2 candidate urls
+2026-04-01 09:42:10,708 [INFO] goldman_scraper: No additional listing content detected; stopping scroll
+2026-04-01 09:42:10,708 [INFO] goldman_scraper: Collected 2 detail urls
+2026-04-01 09:42:19,346 [INFO] goldman_scraper: Processed detail 1/2; jobs=1
+2026-04-01 09:42:23,306 [INFO] goldman_scraper: Processed detail 2/2; jobs=2
+2026-04-01 09:42:25,868 [INFO] goldman_scraper: Finished Goldman Sachs scraper with 2 jobs
+2026-04-01 09:53:06,483 [INFO] goldman_scraper: Starting Goldman Sachs scraper
+2026-04-01 09:53:18,752 [INFO] goldman_scraper: Starting Goldman Sachs scraper
+2026-04-01 09:54:38,544 [INFO] goldman_scraper: Starting Goldman Sachs scraper
+2026-04-01 09:54:48,270 [INFO] goldman_scraper: Scroll round 1 collected 20 candidate urls
+2026-04-01 09:54:48,271 [INFO] goldman_scraper: Collected 20 detail urls
+2026-04-01 09:54:51,796 [INFO] goldman_scraper: Processed detail 1/20; jobs=1
+2026-04-01 09:54:54,783 [INFO] goldman_scraper: Processed detail 2/20; jobs=2
+2026-04-01 09:54:59,539 [INFO] goldman_scraper: Processed detail 3/20; jobs=3
+2026-04-01 09:55:02,210 [INFO] goldman_scraper: Processed detail 4/20; jobs=4
+2026-04-01 09:55:04,620 [INFO] goldman_scraper: Processed detail 5/20; jobs=5
+2026-04-01 09:55:07,295 [INFO] goldman_scraper: Processed detail 6/20; jobs=6
+2026-04-01 09:55:09,808 [INFO] goldman_scraper: Processed detail 7/20; jobs=7
+2026-04-01 09:55:13,537 [INFO] goldman_scraper: Processed detail 8/20; jobs=8
+2026-04-01 09:55:16,001 [INFO] goldman_scraper: Processed detail 9/20; jobs=9
+2026-04-01 09:55:18,089 [INFO] goldman_scraper: Processed detail 10/20; jobs=10
+2026-04-01 09:55:21,144 [INFO] goldman_scraper: Processed detail 11/20; jobs=11
+2026-04-01 09:55:23,519 [INFO] goldman_scraper: Processed detail 12/20; jobs=12
+2026-04-01 09:55:26,429 [INFO] goldman_scraper: Processed detail 13/20; jobs=13
+2026-04-01 09:55:28,646 [INFO] goldman_scraper: Processed detail 14/20; jobs=14
+2026-04-01 09:55:30,782 [INFO] goldman_scraper: Processed detail 15/20; jobs=15
+2026-04-01 09:55:33,672 [INFO] goldman_scraper: Processed detail 16/20; jobs=16
+2026-04-01 09:55:36,587 [INFO] goldman_scraper: Processed detail 17/20; jobs=17
+2026-04-01 09:55:38,955 [INFO] goldman_scraper: Processed detail 18/20; jobs=18
+2026-04-01 09:55:41,800 [INFO] goldman_scraper: Processed detail 19/20; jobs=19
+2026-04-01 09:55:44,437 [INFO] goldman_scraper: Processed detail 20/20; jobs=20
+2026-04-01 09:55:46,690 [INFO] goldman_scraper: Finished Goldman Sachs scraper with 20 jobs
+2026-04-01 09:55:56,196 [INFO] accenture_scraper: Starting Accenture scraper
+2026-04-01 09:55:57,457 [INFO] accenture_scraper: Endpoint rejected https://accenture.wd3.myworkdayjobs.com/wday/cxs/accenturecareers/Careers/jobs with status 422
+2026-04-01 09:55:57,782 [INFO] accenture_scraper: Endpoint rejected https://accenture.wd3.myworkdayjobs.com/wday/cxs/accenturecareers/AccentureCareers/jobs with status 422
+2026-04-01 09:55:58,856 [INFO] accenture_scraper: Endpoint rejected https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenturecareers/Careers/jobs with status 422
+2026-04-01 09:56:15,264 [INFO] wellsfargo_scraper: Starting Wells Fargo scraper
+2026-04-01 09:56:16,566 [INFO] wellsfargo_scraper: Endpoint rejected https://wellsfargo.wd1.myworkdayjobs.com/wday/cxs/wellsfargo/External_Career_Site/jobs with status 422
+2026-04-01 09:56:17,024 [INFO] wellsfargo_scraper: Endpoint rejected https://wellsfargo.wd1.myworkdayjobs.com/wday/cxs/wellsfargo/WF-External/jobs with status 422
+2026-04-01 09:56:19,464 [INFO] wellsfargo_scraper: Endpoint rejected https://wellsfargo.wd5.myworkdayjobs.com/wday/cxs/wellsfargo/External/jobs with status 422
+2026-04-01 10:46:22,897 [INFO] accenture_scraper: Starting Accenture scraper
+2026-04-01 10:46:24,130 [INFO] accenture_scraper: Endpoint rejected https://accenture.wd3.myworkdayjobs.com/wday/cxs/accenturecareers/Careers/jobs with status 422
+2026-04-01 10:46:24,532 [INFO] accenture_scraper: Endpoint rejected https://accenture.wd3.myworkdayjobs.com/wday/cxs/accenturecareers/AccentureCareers/jobs with status 422
+2026-04-01 10:46:25,972 [INFO] accenture_scraper: Endpoint rejected https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenturecareers/Careers/jobs with status 422
+2026-04-01 10:52:20,421 [INFO] accenture_scraper: Starting Accenture scraper
+2026-04-01 10:52:23,704 [INFO] accenture_scraper: Using endpoint: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs
+2026-04-01 10:52:23,705 [INFO] accenture_scraper: Fetching page 1 offset=0
+2026-04-01 10:52:26,046 [INFO] accenture_scraper: Collected 20 jobs so far
+2026-04-01 10:52:26,046 [INFO] accenture_scraper: Finished Accenture scraper with 20 jobs
+2026-04-01 10:54:17,477 [INFO] wellsfargo_scraper: Starting Wells Fargo scraper
+2026-04-01 10:54:18,747 [INFO] wellsfargo_scraper: Endpoint rejected https://wellsfargo.wd1.myworkdayjobs.com/wday/cxs/wellsfargo/External_Career_Site/jobs with status 422
+2026-04-01 10:54:19,121 [INFO] wellsfargo_scraper: Endpoint rejected https://wellsfargo.wd1.myworkdayjobs.com/wday/cxs/wellsfargo/WF-External/jobs with status 422
+2026-04-01 10:54:20,429 [INFO] wellsfargo_scraper: Endpoint rejected https://wellsfargo.wd5.myworkdayjobs.com/wday/cxs/wellsfargo/External/jobs with status 422
+2026-04-01 11:06:42,435 [INFO] wellsfargo_scraper: Starting Wells Fargo scraper
+2026-04-01 11:06:44,709 [INFO] wellsfargo_scraper: Using endpoint: https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs
+2026-04-01 11:06:44,710 [INFO] wellsfargo_scraper: Fetching page 1 offset=0
+2026-04-01 11:06:46,261 [INFO] wellsfargo_scraper: Collected 20 jobs so far
+2026-04-01 11:06:46,262 [INFO] wellsfargo_scraper: Finished Wells Fargo scraper with 20 jobs
+2026-04-01 11:22:09,097 [INFO] microsoft_scraper: Starting Microsoft scraper
+2026-04-01 11:22:12,341 [INFO] microsoft_scraper: Fetching page 1 start=0
+2026-04-01 11:22:18,208 [INFO] microsoft_scraper: Collected 10 jobs so far
+2026-04-01 11:22:19,209 [INFO] microsoft_scraper: Fetching page 2 start=10
+2026-04-01 11:22:25,861 [INFO] microsoft_scraper: Collected 16 jobs so far
+2026-04-01 11:22:26,861 [INFO] microsoft_scraper: Fetching page 3 start=20
+2026-04-01 11:22:34,130 [INFO] microsoft_scraper: Collected 26 jobs so far
+2026-04-01 11:22:34,130 [INFO] microsoft_scraper: Finished Microsoft scraper with 26 jobs
+2026-04-01 11:22:34,948 [INFO] atlassian_scraper: Starting Atlassian scraper
+2026-04-01 11:22:52,077 [INFO] atlassian_scraper: Collected 20 Atlassian detail URLs
+2026-04-01 11:22:52,079 [INFO] atlassian_scraper: Fetching detail 1/20: https://www.atlassian.com/company/careers/details/24868
+2026-04-01 11:22:53,364 [INFO] atlassian_scraper: Fetching detail 2/20: https://www.atlassian.com/company/careers/details/24899
+2026-04-01 11:22:54,166 [INFO] atlassian_scraper: Fetching detail 3/20: https://www.atlassian.com/company/careers/details/24891
+2026-04-01 11:22:54,980 [INFO] atlassian_scraper: Fetching detail 4/20: https://www.atlassian.com/company/careers/details/24468
+2026-04-01 11:22:55,786 [INFO] atlassian_scraper: Fetching detail 5/20: https://www.atlassian.com/company/careers/details/24932
+2026-04-01 11:22:56,589 [INFO] atlassian_scraper: Fetching detail 6/20: https://www.atlassian.com/company/careers/details/24871
+2026-04-01 11:22:57,400 [INFO] atlassian_scraper: Fetching detail 7/20: https://www.atlassian.com/company/careers/details/24926
+2026-04-01 11:22:58,202 [INFO] atlassian_scraper: Fetching detail 8/20: https://www.atlassian.com/company/careers/details/24810
+2026-04-01 11:22:59,007 [INFO] atlassian_scraper: Fetching detail 9/20: https://www.atlassian.com/company/careers/details/24905
+2026-04-01 11:22:59,807 [INFO] atlassian_scraper: Fetching detail 10/20: https://www.atlassian.com/company/careers/details/24858
+2026-04-01 11:23:08,481 [INFO] atlassian_scraper: Fetching detail 11/20: https://www.atlassian.com/company/careers/details/24857
+2026-04-01 11:23:12,395 [INFO] atlassian_scraper: Fetching detail 12/20: https://www.atlassian.com/company/careers/details/23925
+2026-04-01 11:23:13,210 [INFO] atlassian_scraper: Fetching detail 13/20: https://www.atlassian.com/company/careers/details/21017
+2026-04-01 11:23:14,015 [INFO] atlassian_scraper: Fetching detail 14/20: https://www.atlassian.com/company/careers/details/23872
+2026-04-01 11:23:14,821 [INFO] atlassian_scraper: Fetching detail 15/20: https://www.atlassian.com/company/careers/details/23871
+2026-04-01 11:23:23,639 [INFO] atlassian_scraper: Fetching detail 16/20: https://www.atlassian.com/company/careers/details/23870
+2026-04-01 11:23:24,451 [INFO] atlassian_scraper: Fetching detail 17/20: https://www.atlassian.com/company/careers/details/23868
+2026-04-01 11:23:25,276 [INFO] atlassian_scraper: Fetching detail 18/20: https://www.atlassian.com/company/careers/details/23867
+2026-04-01 11:23:26,087 [INFO] atlassian_scraper: Fetching detail 19/20: https://www.atlassian.com/company/careers/details/23865
+2026-04-01 11:23:26,888 [INFO] atlassian_scraper: Fetching detail 20/20: https://www.atlassian.com/company/careers/details/23862
+2026-04-01 11:23:27,101 [INFO] atlassian_scraper: Finished Atlassian scraper with 20 jobs
+2026-04-01 14:13:02,072 [INFO] apple_scraper: Starting Apple scraper
+2026-04-01 14:13:52,563 [INFO] apple_scraper: Scroll round 1 collected 21 candidate urls
+2026-04-01 14:13:52,564 [INFO] apple_scraper: Collected 21 detail urls
+2026-04-01 14:14:00,331 [INFO] apple_scraper: Processed detail 1/21; jobs=1
+2026-04-01 14:14:06,401 [INFO] apple_scraper: Processed detail 2/21; jobs=2
+2026-04-01 14:14:10,881 [INFO] apple_scraper: Processed detail 3/21; jobs=3
+2026-04-01 14:14:15,537 [INFO] apple_scraper: Processed detail 4/21; jobs=4
+2026-04-01 14:14:19,827 [INFO] apple_scraper: Processed detail 5/21; jobs=5
+2026-04-01 14:14:24,857 [INFO] apple_scraper: Processed detail 6/21; jobs=6
+2026-04-01 14:14:29,435 [INFO] apple_scraper: Processed detail 7/21; jobs=7
+2026-04-01 14:14:33,924 [INFO] apple_scraper: Processed detail 8/21; jobs=8
+2026-04-01 14:14:43,561 [WARNING] apple_scraper: Failed detail scrape https://jobs.apple.com/en-us/details/114438158/us-specialist-full-time-part-time-and-part-time-temporary/locationPicker: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-04-01 14:14:43,563 [INFO] apple_scraper: Processed detail 9/21; jobs=8
+2026-04-01 14:15:52,130 [INFO] apple_scraper: Starting Apple scraper
+2026-04-01 14:16:07,752 [INFO] apple_scraper: Scroll round 1 collected 21 candidate urls
+2026-04-01 14:16:07,753 [INFO] apple_scraper: Collected 21 detail urls
+2026-04-01 14:16:12,346 [INFO] apple_scraper: Processed detail 1/21; jobs=1
+2026-04-01 14:16:21,867 [INFO] apple_scraper: Processed detail 3/21; jobs=2
+2026-04-01 14:16:25,216 [INFO] apple_scraper: Processed detail 4/21; jobs=3
+2026-04-01 14:16:30,437 [INFO] apple_scraper: Processed detail 5/21; jobs=4
+2026-04-01 14:16:55,589 [INFO] apple_scraper: Processed detail 6/21; jobs=5
+2026-04-01 14:16:59,792 [INFO] apple_scraper: Processed detail 7/21; jobs=6
+2026-04-01 14:17:04,015 [INFO] apple_scraper: Processed detail 8/21; jobs=7
+2026-04-01 14:17:07,790 [INFO] apple_scraper: Processed detail 9/21; jobs=8
+2026-04-01 14:17:11,823 [INFO] apple_scraper: Processed detail 10/21; jobs=9
+2026-04-01 14:17:15,857 [INFO] apple_scraper: Processed detail 11/21; jobs=10
+2026-04-01 14:17:19,051 [INFO] apple_scraper: Processed detail 12/21; jobs=11
+2026-04-01 14:17:22,239 [INFO] apple_scraper: Processed detail 13/21; jobs=12
+2026-04-01 14:17:26,937 [INFO] apple_scraper: Processed detail 14/21; jobs=13
+2026-04-01 14:17:30,891 [INFO] apple_scraper: Processed detail 15/21; jobs=14
+2026-04-01 14:17:34,877 [INFO] apple_scraper: Processed detail 16/21; jobs=15
+2026-04-01 14:17:38,473 [INFO] apple_scraper: Processed detail 17/21; jobs=16
+2026-04-01 14:17:42,980 [INFO] apple_scraper: Processed detail 18/21; jobs=17
+2026-04-01 14:17:46,592 [INFO] apple_scraper: Processed detail 19/21; jobs=18
+2026-04-01 14:17:50,563 [INFO] apple_scraper: Processed detail 20/21; jobs=19
+2026-04-01 14:17:54,406 [INFO] apple_scraper: Processed detail 21/21; jobs=20
+2026-04-01 14:17:56,679 [INFO] apple_scraper: Finished Apple scraper with 20 jobs
+2026-04-01 14:17:57,992 [INFO] accenture_scraper: Starting Accenture scraper
+2026-04-01 14:18:01,143 [INFO] accenture_scraper: Using endpoint: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs
+2026-04-01 14:18:01,144 [INFO] accenture_scraper: Fetching page 1 offset=0
+2026-04-01 14:18:03,637 [INFO] accenture_scraper: Collected 19 jobs so far
+2026-04-01 14:18:04,838 [INFO] accenture_scraper: Fetching page 2 offset=20
+2026-04-01 14:18:06,656 [INFO] accenture_scraper: Collected 39 jobs so far
+2026-04-01 14:18:06,657 [INFO] accenture_scraper: Finished Accenture scraper with 39 jobs
+2026-04-01 14:18:07,048 [INFO] wellsfargo_scraper: Starting Wells Fargo scraper
+2026-04-01 14:18:09,518 [INFO] wellsfargo_scraper: Using endpoint: https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs
+2026-04-01 14:18:09,519 [INFO] wellsfargo_scraper: Fetching page 1 offset=0
+2026-04-01 14:18:11,188 [INFO] wellsfargo_scraper: Collected 20 jobs so far
+2026-04-01 14:18:11,188 [INFO] wellsfargo_scraper: Finished Wells Fargo scraper with 20 jobs
